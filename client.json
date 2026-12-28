@@ -1,0 +1,9 @@
+{
+  "client_id": "https://ten-ori.github.io/kh-office-oauth/client.json",
+  "client_name": "KH Office",
+  "redirect_uris": ["http://127.0.0.1:4870/links/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
